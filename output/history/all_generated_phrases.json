@@ -29039,7 +29039,399 @@
       "transliteration": "Gün-lük bi-let ne-re-den a-lı-nır?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-13T08:13:18.167344"
+    },
+    {
+      "english": "What’s the house dessert today?",
+      "turkish": "Bugün ev tatlısı ne?",
+      "transliteration": "Bugün ev tatlısı ne?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Can we split this into two?",
+      "turkish": "Bunu iki kişilik bölebilir misiniz?",
+      "transliteration": "Bunu iki kişilik bölebilir misiniz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Do you have halal meat?",
+      "turkish": "Helal et kullanıyor musunuz?",
+      "transliteration": "Helal et kullanıyor musunuz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Is there a vegetarian starter?",
+      "turkish": "Vejetaryen bir başlangıç var mı?",
+      "transliteration": "Vejetaryen bir başlangıç var mı?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Can I add pickles, please?",
+      "turkish": "Turşu ekleyebilir misiniz, lütfen?",
+      "transliteration": "Turşu ekleyebilir misiniz, lütfen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Do you serve Turkish tea here?",
+      "turkish": "Burada Türk çayı var mı?",
+      "transliteration": "Bu rada Türk çayı var mı?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "May I get extra sauce on the side?",
+      "turkish": "Sosunu yanında verebilir misiniz?",
+      "transliteration": "SO sunu yanında verebilir misiniz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I come back to kindness, now.",
+      "turkish": "Şimdi nezaketle geri dönüyorum.",
+      "transliteration": "Şİmdi NEZAKETle geRi döNÜyorum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I relax, even when things feel stuck.",
+      "turkish": "Tıkandığı gibi hissettiğinde bile gevşiyorum.",
+      "transliteration": "tIKANdIĞI giBi hisSETtiğinDE biLe GEvşIyorum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My mind can wander, safely.",
+      "turkish": "Zihnim dolaşsa da güvendesin.",
+      "transliteration": "ziHnIM doLaŞsa da güVEndesin.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I speak slower, and I feel safer.",
+      "turkish": "Daha yavaş konuşuyorum, daha güvende hissediyorum.",
+      "transliteration": "DAha yaVaş KOnuşuYORum, DAha güvENde hissEDİyorum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I choose calm over quick reaction.",
+      "turkish": "Hızlı tepki yerine sakinliği seçiyorum.",
+      "transliteration": "HızLı tePki yeRİne saKİNliĞİ seÇİyorum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I let my heart lead gently.",
+      "turkish": "Kalbim nazikçe yön versin, diyorum.",
+      "transliteration": "kalBİm NAZikçe yöN versin, diYOrum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I stop chasing certainty.",
+      "turkish": "Kesinlik peşinde koşmuyorum.",
+      "transliteration": "keSINlik peŞİnde KOşmuYorum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I can take the hard truth.",
+      "turkish": "Zor gerçeği duymaya hazırım.",
+      "transliteration": "Zor GErçeği DUYMAYA HAZIRIM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I ask, and I do it anyway.",
+      "turkish": "Soruyorum, sonra yine de yapıyorum.",
+      "transliteration": "SOruYORUM, SONRA YİNE DE YAPIYORUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My strength is in my choices.",
+      "turkish": "Gücüm tercihlerimde saklı.",
+      "transliteration": "GüCÜM TErcihLERİMde SAklı.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I set the tone, not the tension.",
+      "turkish": "Gerginliği değil, tonu ben belirlerim.",
+      "transliteration": "GERGİNliği DEĞİL, TONU BEN BELİRLERİM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I can start messy and improve.",
+      "turkish": "Dağınık başlarım, sonra düzeltirim.",
+      "transliteration": "DAĞINIк BAŞLARIM, SONRA DüZELTİRİM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I stay gentle, even when I’m upset.",
+      "turkish": "Sinirlensem bile yumuşak kalırım.",
+      "transliteration": "SİNİRlesEM BİLE YUMUŞAK KALIRIM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I don’t run from discomfort.",
+      "turkish": "Rahatsızlıktan kaçmam.",
+      "transliteration": "RAHATSIZlıKTAN KAÇMAM.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "You make my worries shrink fast.",
+      "turkish": "Endişelerim küçülüyor, hızla.",
+      "transliteration": "Endişelerim küçülüyor, hızla.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Let me love you in quiet ways.",
+      "turkish": "Sana, sessizce sevebilmemi ister misin?",
+      "transliteration": "Sana, sessizce SEvebilmemi ister misin?",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Stay, and I will feel safe.",
+      "turkish": "Kal, ben de güvende olayım.",
+      "transliteration": "Kal, ben de GÜvende olayım.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Tell me your dream tonight, please.",
+      "turkish": "Bana bu gece hayalini anlat, lütfen.",
+      "transliteration": "Bana bu geCe hayalini anLAT, lütfen.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I love your voice when it softens.",
+      "turkish": "Sesin yumuşayınca, içim sakinleşiyor.",
+      "transliteration": "SeSin yumuşayınca, içim SAkinleşiyor.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I want us to grow together.",
+      "turkish": "Birlikte büyümeyi istiyorum.",
+      "transliteration": "BiRLikte büyümeyi isTiyorum.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Your eyes say more than words.",
+      "turkish": "Gözlerin sözden fazlasını söylüyor.",
+      "transliteration": "Gözlerin sözden FAZlasını söylüyor.",
+      "category": "Love",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I believe my timing is valid.",
+      "turkish": "Zamanımın doğru olduğuna inanıyorum.",
+      "transliteration": "ZAMANIMIN dogru olduguna INANIYORUM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I can be seen without performing.",
+      "turkish": "Görünür olabilirim, gösteri yapmak zorunda değil.",
+      "transliteration": "GÖRÜNÜR OLABİLİRİM, GÖSTERİ YAPMAK ZORUNDA DEĞİL.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I speak first, then I think.",
+      "turkish": "Önce konuşurum, sonra düşünürüm.",
+      "transliteration": "ÖNCE KONUŞURUM, SONRA DÜŞÜNÜRÜM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I ask, then I accept the answer.",
+      "turkish": "Soruyorum, sonra gelen cevabı kabul ediyorum.",
+      "transliteration": "SORUYORUM, sonra GELEN CEVABI KABUL EDİYORUM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I trust my calm, especially under pressure.",
+      "turkish": "Özellikle baskı altında sakinliğime güveniyorum.",
+      "transliteration": "ÖZELLİKLE BASKI ALTINDA SAKİNLIĞİME GÜVENİYORUM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My effort counts, even if imperfect.",
+      "turkish": "Mükemmel olmasa da çabam sayılıyor.",
+      "transliteration": "MÜKEMMEL OLMASA DA ÇABAM SAYILIYOR.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I can pause, and still stay confident.",
+      "turkish": "Durabilirim, yine de özgüvenim kalır.",
+      "transliteration": "DURABİLİRİM, YİNE de ÖZGÜVENİM KALIR.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I build it, not just imagine it",
+      "turkish": "Onu hayal etmek yerine inşa ediyorum,",
+      "transliteration": "Onu heYal etmek yeRIne inşa eDIYorum,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I keep promises to myself",
+      "turkish": "Kendime verdiğim sözleri tutuyorum,",
+      "transliteration": "Kendime verDIğim SÖzleRI tuTUyoRUM,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Today I win with better focus",
+      "turkish": "Bugün kazanıyorum, dikkatimi toparlayarak,",
+      "transliteration": "BuGÜn kaZaNıyoRUM, dIkkatimi toPLaYaRak,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I ask, then I practice immediately",
+      "turkish": "Soruyorum, hemen uyguluyorum,",
+      "transliteration": "SoRUYOrum, heMEN uyGuLIYOrum,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "Small progress, big courage grows",
+      "turkish": "Küçük ilerleme, içimde cesareti büyütüyor,",
+      "transliteration": "KÜçÜk iLeRleME, içimde ceSAreTi büYüTüYOyor,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I protect my mornings for results",
+      "turkish": "Sabahlarımı sonuç için koruyorum,",
+      "transliteration": "SaBAHlaRıMı soNUç iÇin koRUYOruM,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I measure wins, not just feelings",
+      "turkish": "Başarıyı hisle değil, ölçüyle görüyorum,",
+      "transliteration": "BaşaRYı hisle deGİl, ölÇÜyLe göRÜYOruM,",
+      "category": "Success",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I have a bad fever, help me",
+      "turkish": "Kötü bir ateşim var, yardım edin.",
+      "transliteration": "KöTÜ bir aTEŞİm var, yarDIM eDIN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My throat is closing, I feel it",
+      "turkish": "Boğazım kapanıyor, bunu hissediyorum.",
+      "transliteration": "BOĞAZIM KApaNıYOR, bunu hİSseDIyorum.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I have a severe allergy in my eyes",
+      "turkish": "Gözlerimde şiddetli bir alerji var.",
+      "transliteration": "GÖZleRİMde ŞİdDetlİ bir aLERjİ var.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My lips are tingling, something is wrong",
+      "turkish": "Dudaklarım karıncalanıyor, bir şeyler oluyor.",
+      "transliteration": "DUdaklaRIM kaRINcaLaNıYOR, bir ŞEYler OLUyor.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I swallowed a cleaning product, help",
+      "turkish": "Bir temizlik ürünü yuttum, yardım edin.",
+      "transliteration": "bir teMİZlik ÜRÜNÜ YUTtum, yarDIM eDIN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I breathed in smoke, I need air",
+      "turkish": "Duman soludum, hava almam lazım.",
+      "transliteration": "DUman soLUDum, hava aLmam laZIM.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "My skin is burning after chemicals",
+      "turkish": "Kimyasaldan sonra cildim yanıyor.",
+      "transliteration": "kiMYAsaldan SONra cİLdim YAniYOR.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I grab my keys, leave fast.",
+      "turkish": "Anahtarlarımı alıyorum, hızlıca çıkıyorum.",
+      "transliteration": "AnahtarLArımı alıyorum, hızlıca çıkıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "First I check my calendar.",
+      "turkish": "Önce takvime bakıyorum.",
+      "transliteration": "ÖNCE takViMe baKıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I brew coffee, then start my day.",
+      "turkish": "Kahvemi demliyorum, sonra güne başlıyorum.",
+      "transliteration": "Kahvemi deMLİyoRUM, sonra güne BAŞlıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I pour water and take my meds.",
+      "turkish": "Bir bardak su doldurup ilaçlarımı alıyorum.",
+      "transliteration": "Bir BARdak su dolduRUP iLAÇlarımı alıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I take the trash out now.",
+      "turkish": "Çöpleri şimdi dışarı çıkarıyorum.",
+      "transliteration": "ÇÖpleri Şİmdi dışarı çıkaRıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I open my window for fresh air.",
+      "turkish": "Hemen pencereyi açıyorum, hava gelsin.",
+      "transliteration": "HEmen penCEREyi AçıyoRUM, haVA gelsin.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "I write a quick morning message.",
+      "turkish": "Kısacık bir sabah mesajı atıyorum.",
+      "transliteration": "KısaCICIK bir SAbah meSAJı atıyoRUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-14T08:48:01.856993"
     }
   ],
-  "last_updated": "2026-12-13T08:13:18.167344"
+  "last_updated": "2026-12-14T08:48:01.856993"
 }
