@@ -29431,7 +29431,399 @@
       "transliteration": "KısaCICIK bir SAbah meSAJı atıyoRUM.",
       "category": "Daily Routine",
       "generated_at": "2026-12-14T08:48:01.856993"
+    },
+    {
+      "english": "That was wild, honestly",
+      "turkish": "Vay canına, gerçekten çok tuhaftı",
+      "transliteration": "Vay canına, gerçekten ÇOK tuhaftı",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I can t believe you said that",
+      "turkish": "Bunu söylediğine inanamıyorum",
+      "transliteration": "Bunu SÖYLEDİĞİNE inanamıyorum",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Don t act brand new, please",
+      "turkish": "Sıfırdan başlamış gibi yapma ya",
+      "transliteration": "Sıfırdan başlamış gibi yapma ya",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Keep it real with me",
+      "turkish": "Benimle gerçekleri paylaş",
+      "transliteration": "Benimle GERÇEKleri paylaş",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "You owe me, straight up",
+      "turkish": "Bana borcun var, direkt",
+      "transliteration": "Bana BORCUN var, DİREKT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Stop flexing, no one cares",
+      "turkish": "Atıp tutma, kimse umursamıyor",
+      "transliteration": "Atıp tutma, KİMSE umursamıyor",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "That s crazy, don t do it",
+      "turkish": "Bu iş çılgınca, yapma",
+      "transliteration": "Bu iş ÇILGINCA, yapma",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Where is check-in for my airline?",
+      "turkish": "Hangi bölümden check-in yapıyorum, lütfen?",
+      "transliteration": "hangi BOLUMDEN check-in YAPIYORUM, lutfen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "My suitcase won’t zip, help me?",
+      "turkish": "Valizim kapanmıyor, bana yardım eder misiniz?",
+      "transliteration": "VALIZIM KAPANMIYOR, bana YARDIM eder misiniz?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Do you have a lost and found?",
+      "turkish": "Kayıp eşya var mı, lütfen?",
+      "transliteration": "KAYIP ESYA VAR mı, lutfen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Can I weigh my bag here?",
+      "turkish": "Çantamı burada tartabilir miyim?",
+      "transliteration": "CANTAMI BURADA TARTABILIr miyim?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I think I’m in the wrong terminal.",
+      "turkish": "Sanırım yanlış terminaldeyim.",
+      "transliteration": "sanirim YANLIS terminalDEYIM.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Is there a coat storage room?",
+      "turkish": "Üstümü emanet edebileceğim bir yer var mı?",
+      "transliteration": "USTUMU emanet edebilecegim bir YER var mı?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Where can I buy snacks after security?",
+      "turkish": "Güvenlikten sonra nereden atıştırmalık alabilirim?",
+      "transliteration": "guVENLIKten sonra nereden ATISTIRMALIK alabilirim?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I’m with you on this one",
+      "turkish": "Ben de bu konuda seninleyim",
+      "transliteration": "Ben de bu konuda seninleyim",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "That feels right, go ahead",
+      "turkish": "Bu bana doğru geliyor, devam et",
+      "transliteration": "Bu bana dogru geliyor, deVam et",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Absolutely, I agree with that",
+      "turkish": "Kesinlikle, buna katılıyorum",
+      "transliteration": "KeSiNlikLe, buna kaTıLıYoRum",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I’ll say yes, no hesitation",
+      "turkish": "Evet diyorum, hiç tereddüt etmem",
+      "transliteration": "Evet diyorum, hic tereddüt etmem",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Let’s do it, I’m in",
+      "turkish": "Hadi yapalım, tamam",
+      "transliteration": "HaDi yaPaLım, taMAm",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I think that’s a solid plan",
+      "turkish": "Bence bu iyi bir plan",
+      "transliteration": "Bence bu iYİ bir plan",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Yes, I’m ready to try",
+      "turkish": "Evet, denemeye hazırım",
+      "transliteration": "Evet, deNeMeYe haZıRım",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Thanks for being so helpful.",
+      "turkish": "Bu kadar yardımcı olduğunuz için teşekkür ederim.",
+      "transliteration": "BU kadar yardımcı OLDUĞUNUZ için TEŞEKKÜR eDERİM.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I really appreciate your patience.",
+      "turkish": "Gerçekten sabrınıza çok teşekkür ederim.",
+      "transliteration": "GErçekten SABRınıza çok TEŞEKKÜR eDERİM.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "That was a kind reply, wow.",
+      "turkish": "Bu kadar nazik bir cevap vermeniz harikaydı.",
+      "transliteration": "Bu kadar NAsik bir CEvap verMENİZ haRiKAydı.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Could you repeat that, please?",
+      "turkish": "Bunu tekrar eder misiniz, lütfen?",
+      "transliteration": "BU nu teKRAR eDER misiniz, LÜtfen?",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "You made my day, thanks.",
+      "turkish": "Beni çok mutlu ettiniz, teşekkür ederim.",
+      "transliteration": "Beni çok MUtlu eTTİNİZ, teŞEKKÜR eDERİM.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Please accept my sincere thanks.",
+      "turkish": "Samimi teşekkürlerimi kabul eder misiniz?",
+      "transliteration": "SaMİmi teŞEKKÜRlerimi kaBUL eDER misiniz?",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I’ll take that seat, if okay.",
+      "turkish": "Tamam olursa oraya geçebilir miyim?",
+      "transliteration": "TAmam oLURsa oRAya geçeBİLİR miYİM?",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I stick with the hard part.",
+      "turkish": "Zor olan kısmı bırakmıyorum.",
+      "transliteration": "Zor olan kısmı BIRAKMIYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I do it, even if imperfect.",
+      "turkish": "Eksik kalsa da yapıyorum.",
+      "transliteration": "Eksik kalsa da YAPIYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I learn, then try a new route.",
+      "turkish": "Öğreniyorum, sonra rotayı değiştiriyorum.",
+      "transliteration": "ÖĞRENİYORUM, sonra rotayı DEĞİŞTİRİYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I set a tiny goal for now.",
+      "turkish": "Şimdi küçük bir hedef koyuyorum.",
+      "transliteration": "Şimdi küçük bir HEDEF KOYUYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I keep going, step by step.",
+      "turkish": "Adım adım devam ediyorum.",
+      "transliteration": "ADIM ADIM devam EDİYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Even on weekdays, I stay at it.",
+      "turkish": "Hafta içi de peşini bırakmıyorum.",
+      "transliteration": "Hafta İÇİ de PEŞİNİ BIRAKMIYORUM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I don’t quit when it feels stuck.",
+      "turkish": "Tıkandığımı hissetsem de bırakmam.",
+      "transliteration": "TIKANDIĞIMI hissetsem de BIRAKMAM.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Hope is my quiet daily practice.",
+      "turkish": "Umut, günlük sessiz bir alışkanlığım.",
+      "transliteration": "Umut, gunluk sessiz bir ALIŞKANLIĞIM.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I text back, hoping for better.",
+      "turkish": "Cevap yazıyorum, daha iyi olsun diye.",
+      "transliteration": "CEVAP yaziyorum, daha iYi olsun diye.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I keep looking, even if it hurts.",
+      "turkish": "Acıtsa da aramaya devam ediyorum.",
+      "transliteration": "ACItsa da aramaya deVAM ediyorum.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Hope says, try again, slowly.",
+      "turkish": "Umut diyor ki, tekrar dene, yavaşça.",
+      "transliteration": "Umut diyOR ki, tekrar dENE, yavaşça.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I turn toward people, not panic.",
+      "turkish": "İnsanlara yöneliyorum, panele değil.",
+      "transliteration": "INsanlara yONeliyorum, panikE değil.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Tonight, I hope without forcing it.",
+      "turkish": "Bu gece, zorlmadan umut ediyorum.",
+      "transliteration": "Bu GEce, zorlamadan umut eDİYORum.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I make space for one good thing.",
+      "turkish": "Tek bir iyi şey için yer açıyorum.",
+      "transliteration": "Tek bir iYİ şey iÇİN yer aÇIyorum.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "What promos are running this week?",
+      "turkish": "Bu hafta hangi indirimler var?",
+      "transliteration": "Bu HAFTA hangi INDIRIMler var?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Is there a discount for cash?",
+      "turkish": "Nakit ödemede ekstra indirim var mı?",
+      "transliteration": "Nakit ODEMede extra INDIRIM var mi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Can you break down the price?",
+      "turkish": "Fiyatı kalem kalem açıklayabilir misiniz?",
+      "transliteration": "FIYATI KALEM kaLEM aciklayabilir MISiniz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Is this price including the warranty?",
+      "turkish": "Bu fiyata garanti dahil mi?",
+      "transliteration": "Bu FIYATA GARANTI dahil mi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "What payment options do you accept?",
+      "turkish": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+      "transliteration": "HANgi ODeme YONTemlerini kaBul ediyorsunuz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Do you have a student discount too?",
+      "turkish": "Öğrenci indirimi sizde de var mı?",
+      "transliteration": "Ogrenci INDIRIMi sizde de var mi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "Can I get a better deal today?",
+      "turkish": "Bugün biraz daha iyi bir fiyat olur mu?",
+      "transliteration": "BUGUN biraz daHA iyi bir FIYAT olur mu?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I train my mind for tough days",
+      "turkish": "Zor günlere zihnimi alıştırıyorum.",
+      "transliteration": "Zor GÜnlere Zihnimi ALIŞTIRIYORUM.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I do one brave thing today",
+      "turkish": "Bugün bir cesur adım atıyorum.",
+      "transliteration": "BUgün bir CESur ADIM ATIYORUM.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I learn from what went wrong",
+      "turkish": "Ne ters gittiyse ondan ders çıkarıyorum.",
+      "transliteration": "NE Ters GİTTİYSE ondan DERS ÇIKARIYORUM.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I turn doubts into questions",
+      "turkish": "Şüphelerimi sorulara çeviriyorum.",
+      "transliteration": "ŞÜphelerimi SORulara çeviriyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I set a timer, then start",
+      "turkish": "Bir zamanlayıcı kuruyorum, sonra başlıyorum.",
+      "transliteration": "Bir ZAMANlayıcı KURUYORUM, SONra BAŞlıyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I protect my focus like it matters",
+      "turkish": "Odak alanımı koruyorum, gerçekten önemli.",
+      "transliteration": "ODak alanımı KORUYORUM, gerÇEKten Önemli.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
+    },
+    {
+      "english": "I practice feedback loops weekly",
+      "turkish": "Haftada bir geri bildirim döngüsü yapıyorum.",
+      "transliteration": "HafTAsında bir GEri BILdirim DÖngüsü YAPIyorum.",
+      "category": "Growth",
+      "generated_at": "2026-12-15T14:51:26.009016"
     }
   ],
-  "last_updated": "2026-12-14T08:48:01.856993"
+  "last_updated": "2026-12-15T14:51:26.009016"
 }
