@@ -30215,7 +30215,399 @@
       "transliteration": "KUçuk de-tay-larI bi-le HA-tırlI-yo-sun.",
       "category": "Friendship",
       "generated_at": "2026-12-16T09:01:21.381339"
+    },
+    {
+      "english": "I can’t talk, I’ll text instead",
+      "turkish": "Şu an konuşamam, ben mesaj atarım",
+      "transliteration": "Su AN konuşamam, ben MESAJ atarım",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Your call is going straight to voicemail",
+      "turkish": "Aramanız direkt telesekretere gidiyor",
+      "transliteration": "ARAMANIZ direk TELESekretere gidiyor",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I’m free now, what’s up?",
+      "turkish": "Şimdi müsaitim, ne oldu?",
+      "transliteration": "ŞIMdi MÜSAITIM, ne OLDU",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Did you receive my screenshot?",
+      "turkish": "Ekran görüntümü aldınız mı?",
+      "transliteration": "Ekran GÖRÜNTÜMÜ aldınız mı",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Can you send me a short video?",
+      "turkish": "Bana kısa bir video atabilir misiniz?",
+      "transliteration": "BANA KISA bir Vİdeo atabilir misiniz",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I’ll call you after I finish this",
+      "turkish": "Bunu bitirince sana hemen ararım",
+      "transliteration": "BUnu BİTİRİNCE saNA heMEn ararım",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Please don’t call, text me only",
+      "turkish": "Lütfen arama, sadece mesaj at",
+      "transliteration": "LÜtfen ARAMA, SADEce mesaj at",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Take a five-minute courage walk.",
+      "turkish": "Beş dakikalık bir cesaret yürüyüşü yap.",
+      "transliteration": "Bes DAKiKalik bir CESaret yuruyusu yap",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Say, I will start, right now.",
+      "turkish": "Şimdi başlıyorum, diye karar ver.",
+      "transliteration": "SHimdi BASliyorum, diye KARAR ver",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Write your values in one line.",
+      "turkish": "Değerlerini tek bir cümleye yaz.",
+      "transliteration": "DEgerlerini TEK bir cumleye yaz",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Do one thing that scares you.",
+      "turkish": "Seni korkutan tek bir işi yap.",
+      "transliteration": "Seni KORkutan TEK bir isi yap",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Fix one recurring problem, today.",
+      "turkish": "Bugün tekrarlayan tek bir sorunu çöz.",
+      "transliteration": "BUGun tekrARlayan TEK bir SOrunu coZ",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Practice calm listening, no fixing.",
+      "turkish": "Onarmadan dinlemeyi dene, sadece duy.",
+      "transliteration": "OnARmadan dinleMeyi DEne, SAdece duy",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Clean one drawer, then leave.",
+      "turkish": "Bir çekmeceyi toparla, sonra çık.",
+      "transliteration": "Bir CekMEceyi toparLA, sonRA cik",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I need help with my form check",
+      "turkish": "Formumu kontrol eder misiniz, lütfen",
+      "transliteration": "Formumu KONtrol eder MISINIZ, lütfen",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Can you show me how to use bands?",
+      "turkish": "Bu direnç bantlarını nasıl kullanacağımı gösterebilir misiniz?",
+      "transliteration": "Bu direnç bantlarını NA sıl kuLLa na ca ğı mı GÖs te re bi lir mi si niz",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "What muscles work during deadlifts?",
+      "turkish": "Deadlift yapınca hangi kaslar çalışır?",
+      "transliteration": "DEADlift ya pınca han gi KASlar ça lı şır",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I feel dizzy after workouts",
+      "turkish": "Antrenmandan sonra başım dönüyor, ne yapmalıyım?",
+      "transliteration": "ANtrenmandan SONRA ba şım DÖNü yor, ne YA pma lıyım",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "How do I hydrate during cardio?",
+      "turkish": "Koşu ya da kardiyo sırasında nasıl su içmeliyim?",
+      "transliteration": "KOşu ya da kar di yo sı ra sın da NA sıl su i çme liyim",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Is it safe to work out with a fever?",
+      "turkish": "Ateşim varken egzersiz yapmak güvenli mi?",
+      "transliteration": "A te şim varken EGzer siz yap mak GÜven li mi",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "What should I eat before lifting?",
+      "turkish": "Ağırlık çalışmadan önce ne yemeliyim?",
+      "transliteration": "A ğır lık ça lış ma dan ÖNce ne YEme liyim",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Happy anniversary, let’s celebrate tonight",
+      "turkish": "Mutlu yıldönümün, bu akşam kutlayalım",
+      "transliteration": "Mutlu YILDÖNÜMÜN, BU AKŞAM KUTLAYALIM",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I saved you a seat, come in",
+      "turkish": "Sana bir yer ayırdım, gel içeri",
+      "transliteration": "SANA BİR YER AYIRDIM, GEL İÇERİ",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Want some cake with extra frosting?",
+      "turkish": "Ekstra kremalı pastadan ister misin?",
+      "transliteration": "EKSTRA KREMALI PASTADAN İSTER MISİN?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "The fireworks start in ten minutes",
+      "turkish": "Mevziler başlıyor, havai fişekler on dakika sonra",
+      "transliteration": "MEVZİLER BAŞLIYOR, HAVAİ FİŞEKLER ON DAKİKA SONRA",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Do you want a mocktail or soda?",
+      "turkish": "İster misin, meyve aromalı içecek mi yoksa soda mı?",
+      "transliteration": "İSTER MİSİN, MEYVE AROMALI İÇECEK Mİ YOKSA SODA MI?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Let me take your coat for you",
+      "turkish": "Üşüme, montunu senin yerine ben alayım",
+      "transliteration": "ÜŞÜME, MONTUNU SENİN YERİNE BEN ALAYIM",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Everyone, grab your plates, please",
+      "turkish": "Herkes, lütfen tabaklarınızı alın",
+      "transliteration": "HERKES, LÜTFEN TABAKLARINIZI ALIN",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Is the air getting warmer today?",
+      "turkish": "Hava bugün biraz daha mı ısınıyor?",
+      "transliteration": "Hava BUGÜN biraz daha mı ISINIyor?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I can hear the rain already.",
+      "turkish": "Yağmuru şimdiden duyuyorum.",
+      "transliteration": "Yağmuru ŞİMDİDEN duyuyorum.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Did the morning drizzle pass?",
+      "turkish": "Sabah çisisi geçti mi?",
+      "transliteration": "Sabah ÇİSİsi geçti mi?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Roads look wet out there.",
+      "turkish": "Yollar dışarıda sırılsıklam görünüyor.",
+      "transliteration": "Yollar dışarıda SIRILSİKLAM görünüyor.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "My commute feels brighter now.",
+      "turkish": "Servis yolculuğu şimdi daha aydınlık gibi.",
+      "transliteration": "Servis YOLculuğu şimdi daha AYDINlık gibi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Do you smell smoke in the air?",
+      "turkish": "Havada duman kokusu var mı?",
+      "transliteration": "Havada DUMAN kokusu var mı?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Traffic will be slow with this rain.",
+      "turkish": "Bu yağmurla trafik yavaşlayacak gibi.",
+      "transliteration": "Bu YAĞmurla trafik YAvaşlayacak gibi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I start with one honest sentence.",
+      "turkish": "Tek bir dürüst cümleyle başlıyorum.",
+      "transliteration": "Tek bir DÜRÜST cümleyle BAŞLIYORUM.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Let your hands do the thinking.",
+      "turkish": "Ellerin düşünsün, sen sadece başla.",
+      "transliteration": "ELLERİN düşünsün, sen sadece BAŞLA.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Choose a tiny risk, then go.",
+      "turkish": "Küçük bir riski seç, sonra ilerle.",
+      "transliteration": "KÜÇÜK bir RİSKİ seç, sonra İLERLE.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Watch one detail, let it teach you.",
+      "turkish": "Tek bir detaya bak, sana öğretsin.",
+      "transliteration": "Tek bir DETAYA bak, sana ÖĞRETSİN.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I move my body, inspiration follows.",
+      "turkish": "Bedeni hareket ettir, ilham gelsin.",
+      "transliteration": "BEDENİ hareket ETTİR, İLHAM GELSİN.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Ask: what would I try today?",
+      "turkish": "Sence bugün ne denemeliyim?",
+      "transliteration": "SENCE BU GÜN ne DENEMELİYİM?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I make space, and new thoughts appear.",
+      "turkish": "Yer açıyorum, yeni düşünceler geliyor.",
+      "transliteration": "YER AÇIYORUM, YENİ düşünceler GELİYOR.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "How do I pay for my fare?",
+      "turkish": "Ücretimi nasıl ödeyebilirim?",
+      "transliteration": "UcretiMi nAsil odeyebilirim?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Where is the station entrance?",
+      "turkish": "İstasyonun giriş yeri nerede?",
+      "transliteration": "Istasyonun giriş yeri nERede?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Is there a ticket inspector nearby?",
+      "turkish": "Yakında bilet kontrolü var mı?",
+      "transliteration": "YakInda biLet konTroLu var mı?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Can I pay with a contactless card?",
+      "turkish": "Temassız kartla ödeyebilir miyim?",
+      "transliteration": "TemAssiz kartla odeyebilir miyim?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Does the tram have an accessible route?",
+      "turkish": "Tramvay için erişilebilir bir rota var mı?",
+      "transliteration": "Tramvay iCin eriŞilebilir bir roTa var mı?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Is there a waiting area under cover?",
+      "turkish": "Yağmurdan korunmak için kapalı bekleme var mı?",
+      "transliteration": "Yağmurdan korunmak iCin kapalı bekleme var mı?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Which stop is closest to City Hall?",
+      "turkish": "Belediye binasına en yakın durak hangisi?",
+      "transliteration": "Belediye binAsına en yakIn durak hanGisi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I want to dispute this charge.",
+      "turkish": "Bu ücreti itiraz etmek istiyorum.",
+      "transliteration": "Bu UCRETi itiraz ETMEK istiyorum.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Can I use my debit card?",
+      "turkish": "Banka kartımı kullanabilir miyim?",
+      "transliteration": "Banka KARTımı kullanabilir MIYIM?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Is there a limit on daily transfers?",
+      "turkish": "Günlük para transferi limiti var mı?",
+      "transliteration": "GUNLUK para TRANSFERi LİMİTİ var mi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "How do I change my overdraft limit?",
+      "turkish": "Banka limitimi nasıl değiştirebilirim?",
+      "transliteration": "Banka LİMİTİmi NA SİL degistirebiliririm?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Do you offer bill pay here?",
+      "turkish": "Burada fatura ödemesi yapabiliyor muyum?",
+      "transliteration": "Burada FATURA ODEMESI yapabiliyor MUYUM?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "I need a receipt for this payment.",
+      "turkish": "Bu ödeme için fiş alabilir miyim?",
+      "transliteration": "Bu ODEME için FIŞ alabilir miyim?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
+    },
+    {
+      "english": "Can you block suspicious transactions?",
+      "turkish": "Şüpheli işlemleri durdurabilir misiniz?",
+      "transliteration": "ŞUPhEli İŞlemleri DUrTURabİLİR misiniz?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-17T01:05:53.897321"
     }
   ],
-  "last_updated": "2026-12-16T09:01:21.381339"
+  "last_updated": "2026-12-17T01:05:53.897321"
 }
