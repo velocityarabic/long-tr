@@ -31391,7 +31391,399 @@
       "transliteration": "KaRAR verMEden Önce YA z.",
       "category": "Wisdom",
       "generated_at": "2026-12-18T22:52:55.563105"
+    },
+    {
+      "english": "I need a doctor for tomorrow",
+      "turkish": "Yarın bir doktora görünmem lazım,",
+      "transliteration": "YARIN bir doktora GÖRÜNMEM laZIM,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Can you tell me the exact dose?",
+      "turkish": "İlacın tam dozunu söyleyebilir misiniz,",
+      "transliteration": "İLaCın TAM doZUNU söyleyebilir miSİNİZ,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Is it safe with my allergies?",
+      "turkish": "Alerjimle birlikte kullanabilir miyim,",
+      "transliteration": "ALERJİmle birLİKte kulLanabilir miYİM,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "What should I avoid while taking it?",
+      "turkish": "Bunu kullanırken nelerden uzak durmalıyım,",
+      "transliteration": "BUNU kuLLANIRken neLERden uZAK durMALIyım,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Can you check my blood pressure?",
+      "turkish": "Tansiyonumu ölçebilir misiniz,",
+      "transliteration": "tanSIYOnumu ölÇEbilir miSİNİZ,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Do you have this brand in stock?",
+      "turkish": "Bu ilacın kendi markası var mı,",
+      "transliteration": "Bu İLaCın kenDi MARkası var mı,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Will it interact with alcohol?",
+      "turkish": "Alkolle birlikte alınır mı,",
+      "transliteration": "ALkolle birLİKte aLıNIR mı,",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Could you share the agenda?",
+      "turkish": "Lütfen toplantı gündemini paylaşır mısın?",
+      "transliteration": "LÜTFEN toplanTI gÜnDEmi paŞAşır mısın?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Please add me to the invite.",
+      "turkish": "Lütfen davete beni de ekler misin?",
+      "transliteration": "LÜTFEN daVETe beNI de ekLER mısın?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Can we finalize the schedule?",
+      "turkish": "Takvimi netleştirebilir miyiz?",
+      "transliteration": "TAKVİmi NETLEŞTİRebiLİR miYİZ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I need a quick desk walkthrough.",
+      "turkish": "Hızlı bir masa düzeni gösterimine ihtiyacım var.",
+      "transliteration": "HIZLI bir maSA DüZENİ gösTERİmiNE İHTIYAcım var.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Where do I submit this request?",
+      "turkish": "Bu talebi nereye göndereceğim?",
+      "transliteration": "BU taLEbi NEReye gönDEReceĞİM?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Can you confirm our meeting room?",
+      "turkish": "Toplantı odasını onaylar mısın?",
+      "transliteration": "TOplanTI oDAsını oNAYlar mısın?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Please update the tracker spreadsheet.",
+      "turkish": "Lütfen takip tablosunu günceller misin?",
+      "transliteration": "LÜTFEN taKİP tabLOsuNU GÜNcelLER miSİN?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I have an allergy to shellfish.",
+      "turkish": "DENİZ KABUKLULUSUNA karşı alerjim var.",
+      "transliteration": "DENIZ kabuklUsuna karsi alerjim var",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Can we get it well-done?",
+      "turkish": "Daha iyi pişmiş olarak alabilir miyiz?",
+      "transliteration": "Daha iYi pişmiş olarak alabilir miyiz",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Do you offer table service?",
+      "turkish": "Garson masamıza bakıyor mu, lütfen?",
+      "transliteration": "Garson masamaZA bakiyor mu, lutfen",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "How long will the food take?",
+      "turkish": "Yemeğin çıkması ne kadar sürer?",
+      "transliteration": "YemeGin cikmasi ne kadar surer",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Is there a vegetarian main course?",
+      "turkish": "Vejetaryen bir ana yemek var mı?",
+      "transliteration": "Vegetaryen bir ana yemek var mi",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I’d like it not too oily.",
+      "turkish": "Çok yağlı olmasın, rica edebilir miyim?",
+      "transliteration": "Cok yaĞli olmasin, rica edebilir miyim",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Do you have lactose-free options?",
+      "turkish": "Laktozsuz ürün seçeneğiniz var mı?",
+      "transliteration": "LakTozsuz urun seceneginiz var mi",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I let my hands rest, gently.",
+      "turkish": "Ellerimi, nazikçe dinlendiriyorum.",
+      "transliteration": "Ellerimi, nAZİKÇE dinlendİRİYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I unclench my grip and exhale.",
+      "turkish": "Sıkılığımı bırakıyor, nefes veriyorum.",
+      "transliteration": "sıkILIĞIMI bIRAKIYOR, neFES veRIYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I soften my brow, right now.",
+      "turkish": "Kaşlarımı hemen yumuşatıyorum.",
+      "transliteration": "KAŞLARIMI heMEN yumuŞATIYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I don’t have to solve everything.",
+      "turkish": "Her şeyi çözmek zorunda değilim.",
+      "transliteration": "her ŞEYİ çözMEK ZORUNDA deĞİLİM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I choose one next kind step.",
+      "turkish": "Bir sonraki nazik adımı seçiyorum.",
+      "transliteration": "bir SONRAki NAZİK aDIYI seÇİYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I return to this simple now.",
+      "turkish": "Şimdi, bu basit anın içine dönüyorum.",
+      "transliteration": "şİmdi, bu baSİT aNIN İÇİNE dönÜYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I let my shoulders drop again.",
+      "turkish": "Omuzlarımı tekrar bırakıyorum.",
+      "transliteration": "oMUZLARIMI teKRAR bIraKIYORUM.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I face it, then move forward.",
+      "turkish": "Onunla yüzleşir sonra ilerlerim.",
+      "transliteration": "Onunla YÜZLEŞİR, SONRA iLERLERIM.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I can handle silence without panic.",
+      "turkish": "Sessizliğe dayanabilirim, panik olmadan.",
+      "transliteration": "SessizLiĞE DAyanabilirim, PAniK olmadan.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I choose calm eyes in conflict.",
+      "turkish": "Tartışmada sakin gözleri seçiyorum.",
+      "transliteration": "TARtiŞmaDA saKIN gözLERİ SEÇİYORUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I don’t chase approval, I stay steady.",
+      "turkish": "Onay peşinde koşmam, dimdik kalırım.",
+      "transliteration": "Onay PEŞİNDE koŞmam, diMDiK KAliRIM.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "My feet stay grounded, my mind too.",
+      "turkish": "Ayaklarım yere basar, aklım da öyle.",
+      "transliteration": "AYaklaRIM yeRe baSAR, akLIM da Öyle.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I speak up, even if I shake.",
+      "turkish": "Titresem de konuşurum, içimden gelene.",
+      "transliteration": "TİTRESem de KONUŞUruM, İÇİmden GELene.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I let go of what I can’t fix.",
+      "turkish": "Düzeltemediklerimi bırakıyorum.",
+      "transliteration": "DÜZelTEMEDİKleRİmi BIRAKIYORUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I deserve respect, right now.",
+      "turkish": "Şu an saygıyı hak ediyorum.",
+      "transliteration": "Su an saygiyi hak ediyorum.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I can lead, even without certainty.",
+      "turkish": "Belirsizliğe rağmen öne çıkabilirim.",
+      "transliteration": "Belirsizliğe ragmen öne cikabilirim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I ask, then I move forward.",
+      "turkish": "Soruyorum, sonra yoluma devam ediyorum.",
+      "transliteration": "Soruyorum, sonra yoluma devam ediyorum.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "My questions make me more confident.",
+      "turkish": "Sorularım beni daha da güçlendiriyor.",
+      "transliteration": "Sorularim beni daha da guclendiriyor.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I speak with warmth, not apology.",
+      "turkish": "Özür dilemeden, içtenlikle konuşuyorum.",
+      "transliteration": "Ozur dilemeden, ictenlikle konusuyorum.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I don’t need to be perfect to start.",
+      "turkish": "Başlamak için kusursuz olmak zorunda değilim.",
+      "transliteration": "Baslamak icin kusursuz olmak zorunda degilim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I can handle feedback calmly.",
+      "turkish": "Geri bildirimi sakinlikle karşılayabilirim.",
+      "transliteration": "Geri bildirimi sakinlikle karsilayabilirim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I shower, then moisturize.",
+      "turkish": "Duş alıyorum, sonra nemlendiriyorum.",
+      "transliteration": "Dus aliyorum, SONRA nemlendiriyorum.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I tie my shoes, calm focus.",
+      "turkish": "Ayakkabımı bağlıyorum, kafam yerine geliyor.",
+      "transliteration": "Ayakkabimi bagliyorum, KAFAM yerine geliyor.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I make coffee, then open emails later.",
+      "turkish": "Kahve yapıyorum, e-postalara sonra bakıyorum.",
+      "transliteration": "Kahve YAPIyorum, e-postaLARA SONRA bakiyorum.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I leave one room spotless.",
+      "turkish": "Bir odayı tertemiz bırakıyorum.",
+      "transliteration": "Bir ODAYI tertemiz biRAkiyorum.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I lock the door, keys double-check.",
+      "turkish": "Kapıyı kilitliyorum, anahtarı da iki kere kontrol ediyorum.",
+      "transliteration": "Kapiyi KILitliyorum, anahtari da IKI kere kontrol ediyorum.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I drink water after brushing.",
+      "turkish": "Dişlerimi fırçaladıktan sonra su içiyorum.",
+      "transliteration": "DisLERimi FIRçaladikTAN sonra SU iciYORUM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I read five minutes, no screen.",
+      "turkish": "Beş dakika kitap okuyorum, ekransız.",
+      "transliteration": "Bes DAKika kiTap oKUyORUM, ekransiz.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "Call an ambulance, breathing is hard",
+      "turkish": "Ambulans çağırın, nefes almakta zorlanıyorum.",
+      "transliteration": "AmBULANS çaĞIRIN, NEfes ALmakTA ZORlaNıYOrum.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I have chest pain, it’s spreading",
+      "turkish": "Göğüs ağrım var, yayılıyor.",
+      "transliteration": "GöĞÜS ağRIM VAR, YAYıLıyor.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "My heart is racing, I’m sweating",
+      "turkish": "Kalbim çok hızlı atıyor, terliyorum.",
+      "transliteration": "KalBIM ÇOK HıZLI aTıYOru, TErLIyoRum.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I feel like I can’t get air",
+      "turkish": "Sanki hava almam imkansız gibi.",
+      "transliteration": "SANki HAva ALmam IMkanSIZ GIbi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "My asthma is flaring, please help",
+      "turkish": "Astımım tuttu, lütfen yardım edin.",
+      "transliteration": "AStıMım TUtTu, LÜtfen YaRDIM EDiN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "I’m having an allergic reaction, fast",
+      "turkish": "Alerjiye benziyor, hızla kötüleşiyorum.",
+      "transliteration": "AlerJİYE BENziyor, HıZla KÖtÜLEşİYOruM.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
+    },
+    {
+      "english": "My tongue is swelling, this is bad",
+      "turkish": "Dilim şişiyor, bu çok ciddi.",
+      "transliteration": "DİLİM ŞİŞİyor, bu ÇOK CIdİ.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T22:34:24.037430"
     }
   ],
-  "last_updated": "2026-12-18T22:52:55.563105"
+  "last_updated": "2026-12-19T22:34:24.037430"
 }
