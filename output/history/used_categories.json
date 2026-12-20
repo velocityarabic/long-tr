@@ -1279,7 +1279,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T22:34:24.060784"
+  "last_updated": "2026-12-20T22:51:24.664164"
 }
