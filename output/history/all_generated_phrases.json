@@ -32567,7 +32567,399 @@
       "transliteration": "CUma GÜNÜ daHA ÖZenli giyinİRİz.",
       "category": "Cultural Traditions",
       "generated_at": "2026-12-22T01:54:28.083858"
+    },
+    {
+      "english": "Can I get a pastry recommendation?",
+      "turkish": "Bana bir pasta önerir misiniz?",
+      "transliteration": "Bana bir PASTA önerir misiniz?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "What kind of bread is today’s special?",
+      "turkish": "Bugün hangi ekmek özel, söyleyebilir misiniz?",
+      "transliteration": "Bugün hangi EKMEK özel, söyleyebilir misiniz?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Is the bakery open right now?",
+      "turkish": "Fırın şu an açık mı?",
+      "transliteration": "FIRIN şu an AÇIK mı?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Could I see the display case?",
+      "turkish": "Teşhirde ne var, görebilir miyim?",
+      "transliteration": "TEŞHİRde ne var, görebilir miyim?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "What pastries are best for sharing?",
+      "turkish": "Paylaşmalık hangi tatlılar iyi?",
+      "transliteration": "Paylaşmalık hanGi TATlılar iyi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Do you have warm brownies today?",
+      "turkish": "Bugün sıcak brownie var mı?",
+      "transliteration": "Bugün SICAK brownie var mı?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can I get a latte, not too sweet?",
+      "turkish": "Az şekerli bir latte alabilir miyim?",
+      "transliteration": "Az ŞEKERli bir LATte alabilir miyim?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Thank you for your steady kindness.",
+      "turkish": "İstikrarlı nezaketin için teşekkür ederim.",
+      "transliteration": "İSTİKRARLI NEZAKETİN için teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I really appreciate you making time.",
+      "turkish": "Zaman ayırdığın için gerçekten teşekkür ederim.",
+      "transliteration": "ZAman ayırdığın için gerçekten teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Thanks for helping me feel grounded.",
+      "turkish": "Beni sakinleştirdiğin için teşekkür ederim.",
+      "transliteration": "Beni sakinLEŞTİRDİĞİN için teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I’m grateful you kept me in the loop.",
+      "turkish": "Beni sürekli bilgilendirdiğin için şükran duyuyorum.",
+      "transliteration": "Beni SÜREKLİ bilgilendirdiğin için şükran duyuyorum.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Thank you for the thoughtful reminder.",
+      "turkish": "Düşünceli hatırlatman için teşekkür ederim.",
+      "transliteration": "DÜŞÜNCELİ hatırlatman için teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I needed that gentle nudge, thank you.",
+      "turkish": "Nazik bir itmen gerektiğinde yanımda olduğun için teşekkür ederim.",
+      "transliteration": "NAZİK bir itmen gerektiğinde yanımda olduğun için teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Thanks for noticing what I was trying.",
+      "turkish": "Ne anlatmaya çalıştığımı fark ettiğin için teşekkür ederim.",
+      "transliteration": "NE anlatmaya çalıştığımı fark ettiğin için teşekkür ederim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "How do I warm up safely?",
+      "turkish": "Güvenli bir ısınmayı nasıl yaparım?",
+      "transliteration": "GUVENLI bir ISINMAYI NASIL YAPARIM",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can you spot my deadlift?",
+      "turkish": "Deadliftimi bana spotlar mısın?",
+      "transliteration": "DEADLIFTIMI bana SPOTLAR MISIN",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "What’s a good beginner core routine?",
+      "turkish": "Yeni başlayanlar için iyi bir core rutini ne?",
+      "transliteration": "Yeni BASLAYANLAR icin IYI bir CORE RUtinI ne",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Teach me the proper squat depth.",
+      "turkish": "Doğru squat derinliğini bana gösterir misin?",
+      "transliteration": "DOGRU SQUAT DERINLIGINI bana GOSTERIR misin",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Is it okay to train today sore?",
+      "turkish": "Bugün çok ağrım varken antrenman yapmak olur mu?",
+      "transliteration": "BUGUN COK AGRIM varken ANTRENMAN yapmak OLUR mu",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "What’s a smart cooldown for legs?",
+      "turkish": "Bacaklar için iyi bir soğuma nasıl olur?",
+      "transliteration": "BACAKLAR icin IYI bir SOGUMA nasil OLUR",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Which workouts burn the most calories?",
+      "turkish": "En çok kalori yaktıran antrenman hangisi?",
+      "transliteration": "EN COK KALORI YAKTIRAN ANTRENMAN HANGISI",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I think it's going to clear up.",
+      "turkish": "Sanki hava birazdan açacak gibi.",
+      "transliteration": "Sanki hava birazdan aCAcak gibi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Is the wind picking up now?",
+      "turkish": "Rüzgar şimdi artıyor mu?",
+      "transliteration": "RÜzgar şimdi aRTIyor mu?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can you hear the thunder in?",
+      "turkish": "Uzakta gök gürültüsü var mı, duyuyor musun?",
+      "transliteration": "Uzakta GÖk gürültüsü var mı, duyuyor musun?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "My hair is getting staticky today.",
+      "turkish": "Saçım bugün elektrikleniyor.",
+      "transliteration": "Saçım BUgün eLEktrikleniyor.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Does it feel colder near the sea?",
+      "turkish": "Denize yakın yerlerde daha mı soğuk?",
+      "transliteration": "DEniZe yaKIN yerlerde daHA mı soğuk?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "How's the sunset looking today?",
+      "turkish": "Bugün gün batımı güzel mi?",
+      "transliteration": "BuGün gün baTIMI güZel mi?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Are the streets slick from yesterday?",
+      "turkish": "Dün yağan yağmur hâlâ kaygan mı yaptı?",
+      "transliteration": "DÜn yağan yağmur haLÂ kayGAN mı yaptı?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I’m calling to reschedule, is now okay?",
+      "turkish": "Aramayıp ertelemek istiyorum, şimdi uygun mu?",
+      "transliteration": "ArAmayıp ertElemek istiyOrum, şimdi uygun mu?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Your call is coming through now.",
+      "turkish": "Araman geliyor, şimdi duyuluyor.",
+      "transliteration": "Araman gelIyor, şimdi duYuluyor.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can you hold on for a minute?",
+      "turkish": "Bir dakika bekleyebilir misin?",
+      "transliteration": "Bir dAkika bekleyebIlir misin?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I can talk in five minutes.",
+      "turkish": "Beş dakikaya kadar müsaitim.",
+      "transliteration": "Beş dAkikaya kadar müsAitim.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I sent it, please check your WhatsApp.",
+      "turkish": "Gönderdim, WhatsApp’tan kontrol eder misin?",
+      "transliteration": "GönderdiM, WhatsApp’Tan kontRol eder misin?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Did you get my call, just now?",
+      "turkish": "Az önce aradım, ulaştı mı?",
+      "transliteration": "Az önce aradım, uLaştı mı?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I’ll reply as soon as I read it.",
+      "turkish": "Okur okumaz sana döneceğim.",
+      "transliteration": "Okur okUymaz sana döneceğim.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Would you like to grab coffee soon?",
+      "turkish": "Yakında kahve içmeye gelir misin?",
+      "transliteration": "Yakinda KAhve ICmeye gelir misin?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "How did you spend your day?",
+      "turkish": "Bugün gününü nasıl geçirdin?",
+      "transliteration": "Bugün gününü NASIL geçirdin?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "I like your style, it suits you.",
+      "turkish": "Tarzını çok beğendim, sana yakışıyor.",
+      "transliteration": "Tarzini ÇOK beğendim, sana YAkişiyor.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can I steal you for a walk?",
+      "turkish": "Seni biraz yürüyüşe çıkarabilir miyim?",
+      "transliteration": "Seni biraz YÜRüyüşe çıkarabilir MIyim?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "You make me feel brave and calm.",
+      "turkish": "Yanında kendimi daha cesur ve sakin hissediyorum.",
+      "transliteration": "YaninDA kendimi daha CEsur ve saKIN hisseDIYorum.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Do you want to watch a movie together?",
+      "turkish": "Birlikte film izleyelim mi?",
+      "transliteration": "Birlikte FİLM izleYELim mi?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Tell me something you love about you.",
+      "turkish": "Kendinle ilgili sevdiğin bir şeyi anlat bana.",
+      "transliteration": "KENDinle ilgiLI sevdiğin bir ŞEYI anLAT bana.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Change the music, feel ideas wake up",
+      "turkish": "Müziği değiştir, fikirler uyanıversin",
+      "transliteration": "Müzİği değişTİR, fİkirler uyanIversin",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Walk five minutes, let your mind reset",
+      "turkish": "Beş dakika yürü, zihnin sıfırlansın",
+      "transliteration": "Beş dakİka yüRÜ, zihNİN sıfIRlansın",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Text a friend, share one spark",
+      "turkish": "Bir arkadaşına mesaj at, tek bir kıvılcımı paylaş",
+      "transliteration": "Bir aRKadaşına meSAj at, tek bir kIvılcımı payLAŞ",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Open a window, breathe in new questions",
+      "turkish": "Pencereyi aç, yeni sorularla nefes al",
+      "transliteration": "PenCEreyi aÇ, yeNI soruLARla neFes al",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Draw without erasing, trust your first instinct",
+      "turkish": "Silmeden çiz, ilk içgüdüne güven",
+      "transliteration": "SiLmeden Çİz, ilk İİçgüdüNE güVen",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Cook by instinct, taste to guide you",
+      "turkish": "Sezgine göre pişir, tadıyla yön ver",
+      "transliteration": "SeZgine gÖre pİŞİR, taDıyLa yön ver",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Start a list of tiny brave moments",
+      "turkish": "Küçük cesur anlardan bir liste yap",
+      "transliteration": "KüÇük ceSUr anlarDan bir liSTE yap",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Happy birthday, let's make a wish!",
+      "turkish": "Doğum günün kutlu olsun, dileğini dileyelim!",
+      "transliteration": "DOGUM GUNUN KUTLU OLSUN, dileğini dileyelim!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Can I get the candle lighter?",
+      "turkish": "Mumları yakmak için çakmağı alabilir miyim?",
+      "transliteration": "MUMLARI YAKMAK ICIN cakmagi alabilir miyim?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Pass me the party napkins, please.",
+      "turkish": "Bana parti peçetelerini uzatır mısın, lütfen.",
+      "transliteration": "BANA PARTI PECETELERINI uzatir misin, LUTfen.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "That toast smells incredible, really.",
+      "turkish": "Bu tostun kokusu inanılmaz, gerçekten.",
+      "transliteration": "BU tostun KOKUSU inanilmaz, gercekten.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Who brought the balloons for the arch?",
+      "turkish": "Takı kemeri için kim balon getirdi?",
+      "transliteration": "TAKI kemeri ICIN kim BALON getirdi?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Let's play a quick round of bingo!",
+      "turkish": "Hadi, hızlı bir bingo turu oynayalım!",
+      "transliteration": "hadi, HIZLI bir bingo turu oynayalim!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
+    },
+    {
+      "english": "Do you want confetti or streamers?",
+      "turkish": "Konfeti mi istersin, şerit mi?",
+      "transliteration": "konFETI mi istersin, SERIT mi?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T23:59:19.979054"
     }
   ],
-  "last_updated": "2026-12-22T01:54:28.083858"
+  "last_updated": "2026-12-22T23:59:19.979054"
 }
