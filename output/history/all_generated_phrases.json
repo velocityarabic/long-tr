@@ -33743,7 +33743,399 @@
       "transliteration": "YANLIŞ SOKAĞA GİRDİM, LÜTFEN YARDIM EDER MİSİNİZ?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-24T23:48:55.428249"
+    },
+    {
+      "english": "Start with a curious question, today.",
+      "turkish": "Bugün meraklı bir soru ile başla.",
+      "transliteration": "buGÜN ME_rakLı bir SO_ru ile başla",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Change the medium, not your idea.",
+      "turkish": "Fikri değil, aracı değiştir.",
+      "transliteration": "fi_kri de_ğil, aRA_cı de_ğiş_tir",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Invent a new ending for anything.",
+      "turkish": "Her şeye yeni bir son uydur.",
+      "transliteration": "her ŞE_yE yeNI bir son uydur",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Collect strange metaphors from overheard talk.",
+      "turkish": "Duyduğun garip benzetmeleri topla.",
+      "transliteration": "duyDU_ğun gaRİP ben_ZET_mele_ri TOpla",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Try three versions, then keep one.",
+      "turkish": "Üç versiyon yap, sonra birini seç.",
+      "transliteration": "ÜÇ verSI_yon yap, SONra biRİni seÇ",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Make one small collage from tickets.",
+      "turkish": "Biletlerden minicik bir kolaj yap.",
+      "transliteration": "biLetLERden miNi_cik bir KO_laj yap",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Talk to your sketch like a friend.",
+      "turkish": "Çiziminle arkadaş gibi konuş.",
+      "transliteration": "Çİ_zim_le arKEmş giBİ koNUŞ",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "How do I check in, please?",
+      "turkish": "Lütfen nasıl giriş yapabilirim?",
+      "transliteration": "Lütfen naSIL giRİŞ yaPABİLİRİM?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Can I check out early today?",
+      "turkish": "Bugün erken çıkış yapabilir miyim?",
+      "transliteration": "BuGÜN ERKEN ÇIKIŞ yaPABİLİR miYİM?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Is there free Wi Fi in rooms?",
+      "turkish": "Odada ücretsiz Wi Fi var mı?",
+      "transliteration": "OdaDA ÜCRETSİZ Wi FI var mı?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "What’s your Wi Fi password?",
+      "turkish": "Wi Fi şifreniz nedir?",
+      "transliteration": "Wi Fi ŞİFReNİZ neDİR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Could I get an invoice for my stay?",
+      "turkish": "Konaklamam için fatura alabilir miyim?",
+      "transliteration": "KoNAKlaMAM İÇİN FAtuRA aLAbİLİR miYİM?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Do you have rooms with connecting doors?",
+      "turkish": "Aralarda bağlantılı oda var mı?",
+      "transliteration": "AraLARda BAĞLANtılı ODA var mı?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Is breakfast included in my rate?",
+      "turkish": "Kahvaltı ücretime dahil mi?",
+      "transliteration": "KAHVALTI ÜcRETİME DAHİL mi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "How spicy is this, really?",
+      "turkish": "Bu ne kadar acı, gerçekten?",
+      "transliteration": "Bu ne KA-dar a-CI, ger-çek-ten?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I want it extra hot, please.",
+      "turkish": "Bir de çok sıcak olsun, lütfen.",
+      "transliteration": "Bir de ÇOK sı-Cak ol-sun, LÜtfen.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Do you have it without onions?",
+      "turkish": "Soğansız yapabilir misiniz?",
+      "transliteration": "So-GAN-sız ya-pa-bi-lir mi-SI-niz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Could I get sauce on top?",
+      "turkish": "Sosun üstüne de koyabilir misiniz?",
+      "transliteration": "So-sun ÜSTÜ-ne de ko-ya-bi-lir mi-SI-niz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Is there a daily lunch special?",
+      "turkish": "Bugün öğle yemeği için özel var mı?",
+      "transliteration": "Bu-GÜN öğ-le yeMEĞİ i-ÇİN ÖZel var mı?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Do you offer gluten-free bread?",
+      "turkish": "Glutensiz ekmek var mı?",
+      "transliteration": "Glu-TEN-siz EK-mek var mı?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "What do you recommend most?",
+      "turkish": "En çok neyi önerirsiniz?",
+      "transliteration": "En çok ne-Yİ ö-NE-ri-rsi-niz?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I keep my promise, even small.",
+      "turkish": "Küçük bile olsa verdiğim sözü tutuyorum.",
+      "transliteration": "Küçük BİLE olsa Verdiğim sÖzü tutuyorUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I say what I need, clearly.",
+      "turkish": "İhtiyacımı netçe söyleyebiliyorum.",
+      "transliteration": "İhtİyacımı NEtçe sÖyleyebiliyorum.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I choose courage over comfort today.",
+      "turkish": "Bugün konforun üstüne cesareti koyuyorum.",
+      "transliteration": "Bügün konFORun üStüne ceSAreti koyuyorUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I stand up for myself quietly.",
+      "turkish": "Kendime usulca sahip çıkıyorum.",
+      "transliteration": "kendİme uSUlca sahİp çıkıyorUM.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I don’t need everyone to agree.",
+      "turkish": "Herkesin aynı fikirde olmasına gerek yok.",
+      "transliteration": "Herkesin AYni fikirDE olmasına geRek yok.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I set boundaries, and I mean it.",
+      "turkish": "Sınırlar koyuyorum, ciddiyim.",
+      "transliteration": "sINırlar koyuyorUM, ciddiyim.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I repair, I don’t just defend.",
+      "turkish": "Sadece savunmam, düzeltirim.",
+      "transliteration": "sAdece SAVUNmam, düZELTİRİM.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I can’t stop shaking, please help.",
+      "turkish": "Durmak bilmiyor titriyorum, lütfen yardım edin.",
+      "transliteration": "Durmak bilmiyor TİTRİYORUM, luften yardim edin.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I have sudden chest tightness, help.",
+      "turkish": "Göğsüm aniden sıkışıyor, yardım edin.",
+      "transliteration": "GÖĞSÜM ANIDEN SIKIŞIYOR, yardim edin.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "My breathing makes a wheezing sound.",
+      "turkish": "Nefes alırken ıslık gibi hırıltı var.",
+      "transliteration": "NeFES ALIRKEN ISLIK GİBİ HIIRILTı VAR.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I’m having a severe allergic rash.",
+      "turkish": "Çok şiddetli bir alerjik döküntü çıktı.",
+      "transliteration": "ÇOK ŞİDDETLİ bir aLERJİK DÖKÜNTÜ çıktı.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I swallowed something sharp, I’m worried.",
+      "turkish": "Keskin bir şey yuttum, endişeliyim.",
+      "transliteration": "KESKİN bir şey YUTTUM, enDIŞELİYİM.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "My back pain is unbearable, call help.",
+      "turkish": "Sırt ağrım dayanılmaz, lütfen yardım çağırın.",
+      "transliteration": "SIRT AĞRIM dayanilmaz, lütfen YARDIM çagirIN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I think I broke a tooth in pain.",
+      "turkish": "Dişim kırıldı gibi, çok acıyor.",
+      "transliteration": "DİŞİM KIRILDI GİBİ, ÇOK ACIyor.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I need this prescription transferred, please.",
+      "turkish": "Bu reçeteyi başka eczaneye devredebilir misiniz, lütfen?",
+      "transliteration": "Bu REÇETEYİ başka ecZAneye deVREdebilir miSİNİZ, lütfen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Can you tell me the hours today?",
+      "turkish": "Bugün eczaneniz saat kaçta kapanıyor?",
+      "transliteration": "BUgün ecZAneniz saat KAÇta kaPANIyor?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Is there a generic for my exact drug?",
+      "turkish": "Tam olarak kullandığım ilacın muadili var mı?",
+      "transliteration": "Tam olaRAK kulLANdiGIM ilacın muA'di li var mı?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Do you accept my insurance here?",
+      "turkish": "Burada sosyal güvenceyle ödeme yapabiliyor muyum?",
+      "transliteration": "BuRAYda soSYal güVenCeyle ödeME yaPABİLİyor MUYum?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Is the medication delayed, maybe?",
+      "turkish": "İlaç bugün çıkmazsa ne zaman gelir?",
+      "transliteration": "İLAÇ BUgün çıkMAZsa ne ZAman geLİR?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I have a rash, can you help?",
+      "turkish": "Kızarıklık çıktı, bana ne önerirsiniz?",
+      "transliteration": "KıZAriKLıK çıkTI, baNA ne Önerirsiniz?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "What side effects should I watch?",
+      "turkish": "Hangi yan etkiler olursa dikkat etmeliyim?",
+      "transliteration": "HanGİ yan etKİler olURsa dikKAT etMEliyim?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Can you summarize the key risks?",
+      "turkish": "Lütfen ana riskleri özetler misin?",
+      "transliteration": "LÜtfen ana Rİskleri ÖZetler mIsin?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I have a question about the scope.",
+      "turkish": "Kapsamla ilgili bir sorum var.",
+      "transliteration": "KAPSamla İlgili bir soRUm var",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Let’s align on the deliverables.",
+      "turkish": "Teslimatlar konusunda hizalanalım.",
+      "transliteration": "tesLİmlar konusunda hiZALanAlım",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Could you share the updated file?",
+      "turkish": "Güncellenmiş dosyayı paylaşabilir misin?",
+      "transliteration": "GÜNCellenmiş DOSyayı paylaşA bilİr misin?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Do we have any blockers right now?",
+      "turkish": "Şu an önümüzde bir engel var mı?",
+      "transliteration": "Şu an Önümüzde bir enGel var mı?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I’ll handle the supplier follow-up.",
+      "turkish": "Tedarikçiyle tekrar görüşmeyi ben hallederim.",
+      "transliteration": "tedARİkçiyle TEkrar göRÜşmeyi ben hallederim",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "Please put this into the ticket system.",
+      "turkish": "Lütfen bunu talep sistemine girer misin?",
+      "transliteration": "LÜtfen bunu taLEp siSTemine giRer mi sin",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I belong in this conversation.",
+      "turkish": "Bu sohbette yerim var.",
+      "transliteration": "Bu SOHbette yerim var.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I can ask for what I need.",
+      "turkish": "İstediğim şeyi sormaktan çekinmem.",
+      "transliteration": "İSTEdiğim ŞEYi sormaktan ÇEKinmem.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "My pace is good, not slow.",
+      "turkish": "Benim hızım iyi, yavaş değil.",
+      "transliteration": "BeNIM hiZIM iyi, YAvaş değil.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I handle doubt like background noise.",
+      "turkish": "Şüpheyi arka plan gürültüsü gibi dinlerim.",
+      "transliteration": "ŞÜpheyi ARka plan gÜRülTÜsü gibi diNlerim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I decide, then I act kindly.",
+      "turkish": "Karar veririm, sonra nazikçe ilerlerim.",
+      "transliteration": "kaRAR veRİRİM, sonRA naZİKçe iLEriLERİM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I don’t shrink when I’m unsure.",
+      "turkish": "Emin değilken de kendimi küçültmem.",
+      "transliteration": "Emin deĞİLken de kenDİmi KÜçültmem.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
+    },
+    {
+      "english": "I can say it better, later.",
+      "turkish": "Daha sonra daha iyi söyleyebilirim.",
+      "transliteration": "DAha sonRA daha iYİ söy leYebilirim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-25T23:35:46.814091"
     }
   ],
-  "last_updated": "2026-12-24T23:48:55.428249"
+  "last_updated": "2026-12-25T23:35:46.814091"
 }
