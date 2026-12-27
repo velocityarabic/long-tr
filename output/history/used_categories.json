@@ -1503,7 +1503,39 @@
     {
       "category": "Common Native Slang",
       "date": "2026-12-26"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-27"
     }
   ],
-  "last_updated": "2026-12-26T23:02:12.613721"
+  "last_updated": "2026-12-27T23:17:14.095719"
 }
