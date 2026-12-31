@@ -1599,7 +1599,39 @@
     {
       "category": "Balance",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T00:59:55.445126"
+  "last_updated": "2026-12-31T00:41:32.917448"
 }
