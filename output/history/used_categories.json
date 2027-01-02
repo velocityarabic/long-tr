@@ -1663,7 +1663,39 @@
     {
       "category": "Strength",
       "date": "2027-01-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Hope",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Love",
+      "date": "2027-01-02"
     }
   ],
-  "last_updated": "2027-01-01T00:58:12.037237"
+  "last_updated": "2027-01-02T00:57:29.293533"
 }
